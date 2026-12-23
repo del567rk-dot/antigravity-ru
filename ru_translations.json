@@ -1803,5 +1803,7 @@
   "Toggle Side Panel": "Переключить боковую панель",
   "Toggle Maximize Side Panel": "Развернуть / свернуть боковую панель",
   "Toggle Overview Panel": "Переключить панель обзора",
-  "Terminal: Select All": "Терминал: выделить всё"
+  "Terminal: Select All": "Терминал: выделить всё",
+  "Pin": "Закрепить",
+  "Mark Unread": "Отметить непрочитанным"
 }

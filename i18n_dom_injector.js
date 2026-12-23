@@ -7,7 +7,7 @@
  * - Strictly protects code blocks (<pre>, <code>, Monaco Editor, xterm terminals, .notranslate)
  * - Strictly protects icon fonts (.google-symbols, .material-symbols-outlined, .material-symbols, .material-icons, .codicon)
  * - Safely translates attributes (placeholder, title, aria-label, data-placeholder) on inputs & textareas
- * - Supports relative timestamps (now -> зараз, 1m -> 1 хв, 2h -> 2 год, etc.)
+ * - Supports relative timestamps (now -> сейчас, 1m -> 1 хв, 2h -> 2 год, etc.)
  * - Allows translation of rich editor placeholder overlays
  */
 (function initUkrainianLocalization() {
@@ -487,7 +487,7 @@
   "Channel": "Канал оновлень",
   "Stable": "Стабільний",
   "Beta": "Бета",
-  "Check Now": "Перевірити зараз",
+  "Check Now": "Перевірити сейчас",
   "Apply": "Застосувати",
   "Discard": "Відкинути",
   "Confirm": "Підтвердити",
@@ -672,7 +672,7 @@
   "Ask anything...": "Запитайте що завгодно...",
   "Ask anything…": "Запитайте що завгодно…",
   "Ask anything": "Запитайте що завгодно",
-  "now": "зараз",
+  "now": "сейчас",
   "1m": "1 хв",
   "2m": "2 хв",
   "3m": "3 хв",
@@ -1231,7 +1231,7 @@
   "Host Environment": "Середовище хоста",
   "Hourly": "Щогодини",
   "How long a quiet interval must be before it collapses": "Тривалість інтервалу бездіяльності перед його згортанням",
-  "I prefer an immediate single response to prioritize productivity right now.": "Я надаю перевагу швидкій однозначній відповіді для підвищення продуктивності просто зараз.",
+  "I prefer an immediate single response to prioritize productivity right now.": "Я надаю перевагу швидкій однозначній відповіді для підвищення продуктивності просто сейчас.",
   "Import AI Studio Project": "Імпортувати проєкт AI Studio",
   "In Progress": "Виконується",
   "In a rush": "Поспішаю",
@@ -1445,7 +1445,7 @@
   "Select your license": "Виберіть вашу ліцензію",
   "Selection Actions": "Дії з виділеним",
   "Semantic": "Семантичний",
-  "Send Now": "Надіслати зараз",
+  "Send Now": "Надіслати сейчас",
   "Send feedback as": "Надіслати відгук як",
   "Sent to Concierge": "Надіслано до Concierge",
   "Setup": "Налаштування",
@@ -1707,7 +1707,7 @@
     const trimmed = str.trim();
     if (!trimmed) return null;
 
-    if (trimmed.toLowerCase() === 'now') return 'зараз';
+    if (trimmed.toLowerCase() === 'now') return 'сейчас';
     if (trimmed.toLowerCase() === 'just now') return 'щойно';
 
     if (Object.prototype.hasOwnProperty.call(TRANSLATIONS, trimmed)) {
